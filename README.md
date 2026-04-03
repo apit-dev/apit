@@ -1,5 +1,7 @@
-# apit
+# Apit
 
-Official website: https://apit.dev
+Developer from Malaysia.
 
-Independent developer building web systems, automation workflows, and digital infrastructure.
+Building automation systems and scalable digital infrastructure.
+
+https://apit.dev
